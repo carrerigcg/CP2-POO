@@ -93,21 +93,6 @@ javac *.java
 java Principal
 ```
 
-## 📊 Avaliação
-
-**Nota: 9.0/10**
-
-| Critério | Status |
-|----------|--------|
-| Encapsulamento | ✅ 10/10 |
-| Construtores | ✅ 10/10 |
-| Herança | ✅ 10/10 |
-| Associação | ✅ 10/10 |
-| Clean Code | ✅ 10/10 |
-| **Deduções** | |
-| Falta diagrama UML (Astah) | -0.5 |
-| Testes limitados | -0.5 |
-
 ## 📚 Referências
 
 - Aula 03: Encapsulamento (Getters e Setters)
