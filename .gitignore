@@ -1,0 +1,25 @@
+# Compiled Java files
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Astah files (before adding diagram)
+*.asta
+*.astah
+
+# Build directories
+out/
+target/
+bin/
